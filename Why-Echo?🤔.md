@@ -12,7 +12,7 @@ ___✨ Packed with a plethora of features designed for seamless day-to-day use, 
   - Echo's Image Uploading feature ensures your visuals are quickly shared within your Telegram chats. Want a unique touch? Try out Echo's Logo Generating feature for personalized flair.
 
 * 🤯 **Unleash the Power of AI with Echo's AI Assistant!**
-  - Powered by Google Gemini Pro, get assistance and information at your fingertips, making your interactions smarter and more efficient.
+  - Echo is Powered up with Google Gemini Pro, get assistance and information at your fingertips, making your interactions smarter and more efficient.
 
 * 🧮 **All-in-One Toolkit for Calculations!**
   - Echo boasts built-in Basic, Scientific, and Unit Calculators, making it your all-in-one toolkit. 
