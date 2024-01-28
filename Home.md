@@ -12,6 +12,6 @@
 
 [Features](https://github.com/theseekerofficial/Echo/wiki/Features%F0%9F%A7%A9)
 
-[Credits]()
+[Credits](https://github.com/theseekerofficial/Echo/wiki/Credits-%F0%9F%A4%9D)
 
 [Know about the team]()
