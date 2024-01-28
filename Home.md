@@ -10,7 +10,7 @@
 
 [Why Echo?](https://github.com/theseekerofficial/Echo/wiki/Why-Echo%3F%F0%9F%A4%94)
 
-[Features]()
+[Features](https://github.com/theseekerofficial/Echo/wiki/Features%F0%9F%A7%A9)
 
 [Credits]()
 
