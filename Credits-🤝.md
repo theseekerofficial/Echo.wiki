@@ -36,4 +36,8 @@
 
 [WZML-X](https://github.com/weebzone/WZML-X)
 
-# Most of the images in this project were created via AI Models (Copilot, GPT-4, Deep AI)
+# Most of the images in this project were created via AI Models 
+
+ - GPT-4
+ - Copilot
+ - Deep AI)
