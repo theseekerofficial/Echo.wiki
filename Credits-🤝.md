@@ -28,7 +28,7 @@
 
 [Elements](https://www.flaticon.com/packs/miscellaneous-elements)
 
-# Framse Used for Logo Generation from,
+# Frames Used for Logo Generation from,
 
 [PNGKEY](https://www.pngkey.com)
 
