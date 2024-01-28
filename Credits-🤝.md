@@ -1,4 +1,9 @@
-![Credits](https://telegra.ph/file/6422c57d4fad2ff5810fb.jpg)
+<p align="center">
+    <a href="https://github.com/theseekerofficial/Echo/wiki/Credits-%F0%9F%A4%9D">
+        <kbd>
+            <img width="275" src="https://telegra.ph/file/6422c57d4fad2ff5810fb.jpg" alt="Credits">
+        </kbd>
+    </a>
 
 # Font Files Used in this Project,
 
@@ -40,4 +45,4 @@
 
  - GPT-4
  - Copilot
- - Deep AI)
+ - Deep AI
