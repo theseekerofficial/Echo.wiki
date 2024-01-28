@@ -14,4 +14,4 @@
 
 [Credits](https://github.com/theseekerofficial/Echo/wiki/Credits-%F0%9F%A4%9D)
 
-[Know about the team]()
+[Know about the team](https://github.com/theseekerofficial/Echo/wiki/Yet-to-Come-%F0%9F%8E%AF)
