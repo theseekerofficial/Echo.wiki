@@ -1,3 +1,5 @@
+[Credits](https://telegra.ph/file/6422c57d4fad2ff5810fb.jpg)
+
 # Font Files Used in this Project,
 
 [Angelina Font](https://www.fontspace.com/angelina-font-f33429)
