@@ -4,9 +4,9 @@
 
 **Echo is your personal AI assistant on Telegram, designed to enhance your productivity by providing seamless needs. With MongoDB integration, your reminders, schedules, broadcasts, APIs, and others persist even if the bot restarts, ensuring you never miss a moment.**
 
-Pages
+# Pages
 
-Why Echo?
-Features
-Credits
-Know about the team
+[Why Echo?](https://github.com/theseekerofficial/Echo/wiki/Why-Echo%3F%F0%9F%A4%94)
+[Features]()
+[Credits]()
+[Know about the team]()
