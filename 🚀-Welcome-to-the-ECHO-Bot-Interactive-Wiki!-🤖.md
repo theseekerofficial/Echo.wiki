@@ -1,1 +1,12 @@
-Test
+![Echo](https://telegra.ph/file/a73a7d59d4a139df59c16.jpg)
+
+# **Current Version - ECHO v1.0.0**
+
+**Echo is your personal AI assistant on Telegram, designed to enhance your productivity by providing seamless needs. With MongoDB integration, your reminders, schedules, broadcasts, APIs, and others persist even if the bot restarts, ensuring you never miss a moment.**
+
+Pages
+
+Why Echo?
+Features
+Credits
+Know about the team
