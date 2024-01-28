@@ -5,7 +5,7 @@
         </kbd>
     </a>
 
-# Font Files Used in this Project,
+## Font Files Used in this Project,
 
 [Angelina Font](https://www.fontspace.com/angelina-font-f33429)
 
@@ -27,21 +27,21 @@
 
 **With some free to use google fonts**
 
-# Graphics Used in this project,
+## Graphics Used in this project,
 
 [Apple](https://www.flaticon.com/packs/apple-logos-5)
 
 [Elements](https://www.flaticon.com/packs/miscellaneous-elements)
 
-# Frames Used for Logo Generation from,
+## Frames Used for Logo Generation from,
 
 [PNGKEY](https://www.pngkey.com)
 
-# Inspirations for README.md file from,
+## Inspirations for README.md file from,
 
 [WZML-X](https://github.com/weebzone/WZML-X)
 
-# Most of the images in this project were created via AI Models 
+## Most of the images in this project were created via AI Models 
 
  - GPT-4
  - Copilot
